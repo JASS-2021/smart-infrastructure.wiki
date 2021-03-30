@@ -9,3 +9,5 @@ What we've done so far:
 | 29th | Introduction + technical set up |
 | 30th | Setting up deployment           |
 | 30th | Setting up pipeline             |
+
+[Munich Deployment Setup](https://github.com/JASS-2021/JASS-2021/blob/trunk/Munich.md)
