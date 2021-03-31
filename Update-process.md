@@ -15,7 +15,7 @@
 ### For each deployment project:
 1. **Github**: Connect to the Raspberry Pi via SSH
 2. **RBP**: Download DI_B, read current hostname from Nginx config
-3. **RBP**: Start DC_2 with current hostname as an argument and remember container name
+3. **RBP**: Start DC_2 with current hostname as an argument and DI_B and remember container name
 4. **DC_2**: Call DC_1 using the delivered hostname and sync the current state
 5. **RBP**: Wait for full startup of DC_2, save DC_2 docker container name as the new hostname in the Nginx config
 6. **RBP**: Reload Nginx
