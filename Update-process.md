@@ -10,8 +10,9 @@ DC_1 running with DI_A, DC_2 inactive. DC_1 used for active service.
 5. **Github**: Notify Broker on Raspberry Pi
 6. **Broker**: Download DI_B, start DC_2 with DI_A
 7. **Broker**: Wait for DC_2 start-up finished
-8. **Broker**: Switch to DC_2 for active service
-7. **Broker**: shutdown DC_1, restart DC_1 with DI_B
-8. **Broker**: Wait for DC_2 start-up finished
-9. **Broker**: Switch to DC_1 for active service
-7. **Broker**: shutdown DC_2, Delete DI_A
+8. **Broker**: Sync DC_1 to DC_2
+9. **Broker**: Switch to DC_2 for active service
+10. **Broker**: shutdown DC_1, restart DC_1 with DI_B
+11. **Broker**: Wait for DC_2 start-up finished
+12. **Broker**: Switch to DC_1 for active service
+12. **Broker**: shutdown DC_2, Delete DI_A
