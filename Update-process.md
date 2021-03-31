@@ -1,6 +1,6 @@
 ### Initial conditions:
 * Raspberry Pi with current docker image A (DI_A),
-* the new update as docker image B (DI_B).
+* The new update as docker image B (DI_B).
 * Theoretical instances on the Raspberry Pi 1 and 2 (DC_1, DC_2).
 * The Nginx with the hostname equal to the container name of DC_1 and therefore DC_1 used for the active service
 * DC_1 running with DI_A
