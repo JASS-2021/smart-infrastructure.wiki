@@ -13,6 +13,6 @@ DC_1 running with DI_A, DC_2 inactive. DC_1 used for active service.
 8. **Broker**: Sync DC_1 to DC_2
 9. **Broker**: Switch to DC_2 for active service
 10. **Broker**: shutdown DC_1, restart DC_1 with DI_B
-11. **Broker**: Wait for DC_2 start-up finished
+11. **Broker**: Wait for DC_1 start-up finished
 12. **Broker**: Switch to DC_1 for active service
 12. **Broker**: shutdown DC_2, Delete DI_A
